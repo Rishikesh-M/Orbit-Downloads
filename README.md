@@ -2,17 +2,16 @@
 
 **[Download the signed APK](https://github.com/Rishikesh-M/Orbit-Downloads/releases/latest/download/Orbit-Connect.apk)** · [Release notes](https://github.com/Rishikesh-M/Orbit-Downloads/releases/latest)
 
-Orbit Connect opens a remote Windows or Linux desktop from a compatible Orbit host. The app requires Android 8 or later.
+Orbit Connect 1.5 opens directly to public Linux rentals on Android 8 or later. No pairing file, IP address or port is required on a fresh install.
 
 ## Getting started
 
-1. Download the APK on your phone and open it to install Orbit Connect.
-2. Ask your Orbit host administrator for a private pairing file. The download alone does not include server access or an account.
-3. Tap **Sign in** or **Sign up & set PIN** and select the file from your trusted administrator. Delete the transferred copy after pairing.
-4. Sign in or create an account if your host allows registration. Choose an assigned desktop and enter your six-digit PIN.
+1. Install the signed APK and open Orbit Connect over Wi-Fi or mobile data.
+2. Select **Sign Up**, enter your email and a unique password of at least 12 characters, and set a six-digit PIN. Returning public users can **Sign In**.
+3. Choose Linux and enter your PIN. If the host is busy, tap **Refresh** later.
 
-Free rentals reset when you disconnect. Save your work elsewhere before leaving a rental.
+The host provides one free temporary Linux VM at a time, subject to availability. The VM has no outbound internet. Files disappear on disconnect or when the one-hour login expires.
 
-Keep pairing files private. To remove a pairing, clear Orbit Connect's app storage. Orbit Connect installs separately from the preconfigured Orbit app.
+Public accounts are separate from private Orbit accounts. An existing paired installation keeps its original host on update. Orbit Connect installs separately from the private Orbit app.
 
 This repository contains downloads only.
